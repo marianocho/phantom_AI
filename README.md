@@ -21,3 +21,5 @@ A tela combina essas evidências e os agregados do Vault por data de captura. O 
 ## Cópia opcional no iCloud Drive
 
 Com o iCloud Drive ativo no Mac e a memória local configurada, execute `node scripts/backup-private.mjs`. O comando substitui de forma atômica o arquivo **Phantom Privado/phantom-privado.tar.gz**. O pacote contém o histórico, as decisões selecionadas e os relatos deste projeto, além de uma cópia SQLite das despesas. O banco em uso fica no Mac. A Apple gerencia a sincronização do arquivo. O comando `node --test tests/scripts/backup-private.test.mjs` verifica o conteúdo do pacote e sua restauração com dados fictícios.
+
+Para manter a cópia atualizada enquanto usa o Phantom no Mac, execute o build e inicie o servidor com `npm run start:private`. Essa sessão observa alterações nos arquivos do projeto e no banco e atualiza o pacote do iCloud. Uma nova sessão também faz uma cópia ao iniciar. Use `npm start` para iniciar apenas o servidor.

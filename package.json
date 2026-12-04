@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest",
     "test:run": "vitest run",
-    "test:ui": "vitest --ui"
+    "test:ui": "vitest --ui",
+    "start:private": "node scripts/private-session.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.106.1",
