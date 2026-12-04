@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/source-edit-reminder.sh",
+            "shell": "bash",
+            "timeout": 10,
+            "statusMessage": "Verificando se docs/tests/memória precisam de update..."
+          }
+        ]
+      }
+    ]
+  }
+}
